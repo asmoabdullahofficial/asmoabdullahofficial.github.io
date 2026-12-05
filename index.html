@@ -1,78 +1,235 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ASMO ABDULLAH | Official Site</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
-    <script type="application/ld+json">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ASMO ABDULLAH | Official Site: Rapper, Lyricist &amp; Visual Artist</title>
+<meta name="description" content="Official 3D website of ASMO ABDULLAH, rapper and lyricist from Bangladesh based in Muscat. Explore every release, watch videos and listen on Spotify, Apple Music and YouTube Music.">
+<meta name="theme-color" content="#06060a">
+<link rel="canonical" href="https://asmoabdullahofficial.github.io/">
+<link rel="icon" href="assets/profile.jpg">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="ASMO ABDULLAH | Official Site">
+<meta property="og:description" content="Rapper and lyricist from Bangladesh, based in Muscat. Every release, auto-synced.">
+<meta property="og:url" content="https://asmoabdullahofficial.github.io/">
+<meta property="og:image" content="https://asmoabdullahofficial.github.io/assets/photo1.jpg">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="modulepreload" href="three.module.min.js">
+
+<script type="application/ld+json">
 {
   "@context": "https://schema.org",
   "@type": "MusicGroup",
   "name": "ASMO ABDULLAH",
-  "description": "Rapper and Lyricist from Bangladesh based in Oman",
+  "description": "Rapper and lyricist from Bangladesh, based in Muscat, Oman",
   "url": "https://asmoabdullahofficial.github.io/",
+  "genre": ["Hip Hop", "Rap"],
   "sameAs": [
-    "https://www.facebook.com/ASMOABDULLAHofficial",
-    "https://www.instagram.com/asmoabdullah/",
+    "https://open.spotify.com/artist/0Zw4jjy9vBDgwKBVbXfhYW",
+    "https://music.apple.com/om/artist/asmo-abdullah/1860330114",
+    "https://music.youtube.com/@asmoabdullah",
     "https://www.youtube.com/@ASMOABDULLAH",
-    "https://open.spotify.com/track/3AtRL5YICLxLV7wpigBTcl?si=c3667c14bffd4acc7",
-    "https://music.apple.com/us/artist/asmo-abdullah/1860330114"
+    "https://www.instagram.com/asmoabdullah",
+    "https://x.com/asmoabdullah",
+    "https://www.facebook.com/ASMOABDULLAHofficial"
   ]
 }
 </script>
 </head>
 <body>
 
-    <header class="hero">
-        <div class="hero-content">
-            <h1>ASMO ABDULLAH</h1>
-            <p>Rapper | Lyricist | Music Artist</p>
-            <div class="social-icons">
-                <a href="https://www.facebook.com/ASMOABDULLAHofficial" target="_blank" title="Facebook"><i class="fab fa-facebook"></i></a>
-                <a href="https://www.instagram.com/asmoabdullah/" target="_blank" title="Instagram"><i class="fab fa-instagram"></i></a>
-                <a href="https://x.com/asmoabdullah" target="_blank" title="X (Twitter)"><i class="fab fa-x-twitter"></i></a>
-                <a href="https://www.youtube.com/@ASMOABDULLAH" target="_blank" title="YouTube"><i class="fab fa-youtube"></i></a>
-                <a href="https://open.spotify.com/track/3AtRL5YICLxLV7wpigBTcl?si=c3667c14bffd4acc4" target="_blank" title="Spotify"><i class="fab fa-spotify"></i></a>
-                <a href="https://music.apple.com/us/artist/asmo-abdullah/1860330114" target="_blank" title="Apple Music"><i class="fa-solid fa-music"></i></a>
-                <a href="http://music.amazon.co.uk/artists/B0G66MZF8B/asmo-abdullah" target="_blank" title="Amazon Music"><i class="fab fa-amazon"></i></a>
-            </div>
+<a class="skip" href="#main">Skip to content</a>
+
+<div id="loader" aria-hidden="true">
+  <div class="loader-in">
+    <div class="loader-disc"></div>
+    <p>ASMO ABDULLAH</p>
+  </div>
+</div>
+
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
+
+<header class="bar" id="bar">
+  <a class="brand" href="#home" data-nav>ASMO ABDULLAH</a>
+  <button class="burger" id="burger" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="drawer">
+    <span></span><span></span><span></span>
+  </button>
+</header>
+<div class="scrim" id="scrim" hidden></div>
+<nav class="drawer" id="drawer" aria-label="Main menu" aria-hidden="true">
+  <p class="drawer-label">Menu</p>
+  <a href="#home" data-nav>Home</a>
+  <a href="#releases" data-nav>3D Releases</a>
+  <a href="#library" data-nav>All Music</a>
+  <a href="#videos" data-nav>Videos</a>
+  <a href="#about" data-nav>About</a>
+  <a href="#connect" data-nav>Connect</a>
+</nav>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="wrap hero-inner">
+      <p class="eyebrow rise">Rapper &middot; Lyricist &middot; Visual Artist</p>
+      <h1 class="hero-name" id="heroName" aria-label="ASMO ABDULLAH">ASMO<br>ABDULLAH</h1>
+      <p class="hero-role rise d3">
+        <span class="rot"><span class="rot-in">
+          <span>Conscious Rap</span><span>Bangla</span><span>Hindi</span><span>Sylheti</span><span>Conscious Rap</span>
+        </span></span>
+      </p>
+      <p class="hero-sub rise d4">From Bangladesh to Muscat. I don't just write rhymes, I document reality.</p>
+      <div class="hero-cta rise d5">
+        <a class="btn btn-pri" href="#releases" data-nav>Enter the 3D library</a>
+        <a class="btn btn-ghost" href="https://open.spotify.com/artist/0Zw4jjy9vBDgwKBVbXfhYW" target="_blank" rel="noopener">Open in Spotify</a>
+      </div>
+    </div>
+    <a class="scroll-hint" href="#releases" data-nav aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <!-- 3D RELEASE CAROUSEL (scroll or drag to spin) -->
+  <section class="stage-sec" id="releases" aria-label="3D release carousel">
+    <div class="stage" id="stage">
+      <div class="stage-top wrap">
+        <p class="eyebrow">Auto-synced &middot; <span id="relCount">0</span> releases</p>
+        <h2>The Library</h2>
+        <p class="hint"><span class="hint-touch">Swipe sideways or scroll</span><span class="hint-mouse">Scroll, drag or use the arrows</span> to spin. Tap the front cover to play.</p>
+      </div>
+      <div class="hud wrap">
+        <button class="arrow" id="prevBtn" type="button" aria-label="Previous release">&#8592;</button>
+        <div class="hud-card" id="hudCard" aria-live="polite">
+          <p class="hud-n"><span id="hudIdx">01</span> / <span id="hudTot">00</span></p>
+          <h3 id="hudTitle">Loading releases</h3>
+          <p class="hud-meta" id="hudMeta"></p>
+          <div class="hud-actions">
+            <button class="btn btn-pri btn-sm" id="hudPlay" type="button">Play here</button>
+            <a class="btn btn-ghost btn-sm" id="hudSpotify" target="_blank" rel="noopener" href="#">Spotify</a>
+            <a class="btn btn-ghost btn-sm" id="hudApple" target="_blank" rel="noopener" href="#">Apple Music</a>
+          </div>
         </div>
-    </header>
+        <button class="arrow" id="nextBtn" type="button" aria-label="Next release">&#8594;</button>
+      </div>
+    </div>
+  </section>
 
-    <section class="bio">
-        <div class="container">
-            <img src="assets/photo1.jpg" alt="Asmo Abdullah" class="profile-img">
-            <div class="bio-text">
-                <h2>About Me</h2>
-                <p>ASMO ABDULLAH is a dedicated Rapper and Lyricist from Bangladesh, now based in Oman. With a focus on powerful storytelling and authentic rap delivery, he brings a raw perspective to the modern hip-hop scene. Every bar he writes is a testament to his journey and his unwavering passion for the art of music.</p>
-            </div>
+  <!-- FULL LIBRARY -->
+  <section class="sec" id="library">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Everything, always up to date</p>
+        <h2>All Music</h2>
+        <label class="search"><span class="sr">Search releases</span>
+          <input id="search" type="search" placeholder="Search a song..." autocomplete="off" inputmode="search">
+        </label>
+      </div>
+      <div class="grid" id="libGrid" aria-live="polite"></div>
+      <div class="more"><button class="btn btn-ghost" id="libMore" type="button" hidden>Show more</button></div>
+    </div>
+  </section>
+
+  <!-- VIDEOS -->
+  <section class="sec" id="videos">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="eyebrow">Auto-synced from YouTube</p>
+        <h2>Videos</h2>
+      </div>
+      <div class="vrow" id="vidRow"></div>
+      <div class="playlist reveal">
+        <h3>Official playlist</h3>
+        <iframe title="ASMO ABDULLAH Spotify playlist" loading="lazy"
+          src="https://open.spotify.com/embed/playlist/4CdYYVaj9zQgxRx0agjydN?utm_source=generator&amp;theme=0"
+          width="100%" height="380"
+          allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="sec" id="about">
+    <div class="wrap about">
+      <div class="about-pic reveal" data-tilt>
+        <img src="assets/photo1.jpg" alt="ASMO ABDULLAH" width="1001" height="559" loading="lazy">
+      </div>
+      <div class="about-txt reveal">
+        <p class="eyebrow">About</p>
+        <h2>I document reality.</h2>
+        <p>ASMO ABDULLAH is a rapper and lyricist from Bangladesh, now living in Muscat, Oman. He started rapping at 17, stepped back to rethink his direction, and returned with what he calls Conscious Rap.</p>
+        <p>His songs carry real struggles, the daily "9 to 5" grind, ambition, heartbreak and honest emotion, in Bangla, Hindi and Sylheti.</p>
+        <div class="stats">
+          <div><b id="statRel">0</b><span>Releases</span></div>
+          <div><b id="statVid">0</b><span>Videos</span></div>
+          <div><b>3</b><span>Languages</span></div>
         </div>
-    </section>
+      </div>
+    </div>
+  </section>
 
-    <section class="music">
-        <h2>Latest Tracks</h2>
-        <div class="track-list">
-            <div class="video-container"><iframe src="https://www.youtube.com/embed/o-8h8oGMYLM" frameborder="0" allowfullscreen></iframe></div>
-            <div class="video-container"><iframe src="https://www.youtube.com/embed/DOLM2ActMOc" frameborder="0" allowfullscreen></iframe></div>
-            <div class="video-container"><iframe src="https://www.youtube.com/embed/QJuo33XK7Fc" frameborder="0" allowfullscreen></iframe></div>
-        </div>
-    </section>
+  <!-- VISUALS -->
+  <section class="sec" id="visuals">
+    <div class="wrap">
+      <div class="sec-head reveal"><p class="eyebrow">Behind the music</p><h2>Visuals</h2></div>
+      <div class="shots">
+        <figure class="reveal" data-tilt><img src="assets/photo2.jpg" alt="Visual 1" width="1000" height="1000" loading="lazy"></figure>
+        <figure class="reveal" data-tilt><img src="assets/photo3.jpg" alt="Visual 2" width="1000" height="1000" loading="lazy"></figure>
+        <figure class="reveal" data-tilt><img src="assets/photo4.jpg" alt="Visual 3" width="1000" height="1000" loading="lazy"></figure>
+      </div>
+    </div>
+  </section>
 
-    <section class="gallery">
-        <h2>Visuals</h2>
-        <div class="photo-grid">
-            <img src="assets/photo2.jpg" alt="Visual 1">
-            <img src="assets/photo3.jpg" alt="Visual 2">
-            <img src="assets/photo4.jpg" alt="Visual 3">
-        </div>
-    </section>
+  <!-- CONNECT -->
+  <section class="sec" id="connect">
+    <div class="wrap narrow">
+      <div class="sec-head reveal"><p class="eyebrow">Stream &amp; follow</p><h2>Connect</h2></div>
+      <div class="plat reveal">
+        <a href="https://open.spotify.com/artist/0Zw4jjy9vBDgwKBVbXfhYW" target="_blank" rel="noopener"><b>Spotify</b><span>Listen</span></a>
+        <a href="https://music.apple.com/om/artist/asmo-abdullah/1860330114" target="_blank" rel="noopener"><b>Apple Music</b><span>Listen</span></a>
+        <a href="https://music.youtube.com/@asmoabdullah" target="_blank" rel="noopener"><b>YouTube Music</b><span>Listen</span></a>
+        <a href="https://music.amazon.com/artists/B0G66989KY/asmo-abdullah" target="_blank" rel="noopener"><b>Amazon Music</b><span>Listen</span></a>
+        <a href="https://www.boomplay.com/artists/EQITaxcLtgTjTSoA0LHRd8e5" target="_blank" rel="noopener"><b>Boomplay</b><span>Listen</span></a>
+        <a href="https://linktr.ee/asmoabdullah" target="_blank" rel="noopener"><b>Linktree</b><span>All links</span></a>
+      </div>
+      <div class="pills reveal">
+        <a href="https://www.instagram.com/asmoabdullah" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://x.com/asmoabdullah" target="_blank" rel="noopener">X</a>
+        <a href="https://www.facebook.com/ASMOABDULLAHofficial" target="_blank" rel="noopener">Facebook</a>
+        <a href="https://www.youtube.com/@ASMOABDULLAH" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.tiktok.com/@asmoabdullah" target="_blank" rel="noopener">TikTok</a>
+      </div>
+      <div class="cards reveal">
+        <div class="card"><h3>Official inquiries</h3><p>Business, bookings, press.</p>
+          <a class="btn btn-pri" href="mailto:asmoabdullahofficial@gmail.com">asmoabdullahofficial@gmail.com</a></div>
+        <div class="card"><h3>General contact</h3><p>Collabs, feedback, hello.</p>
+          <a class="btn btn-ghost" href="mailto:asmorap@gmail.com">asmorap@gmail.com</a></div>
+      </div>
+    </div>
+  </section>
 
-    <footer>
-        <p>Contact for Inquiries: <a href="mailto:asmorap@gmail.com">asmorap@gmail.com</a></p>
-        <p>© 2025 ASMO ABDULLAH. All Rights Reserved.</p>
-    </footer>
+</main>
 
+<footer class="foot">
+  <p>&copy; 2026 ASMO ABDULLAH &nbsp;|&nbsp; <a href="https://asmoabdullah.xyz" target="_blank" rel="noopener">asmoabdullah.xyz</a> &nbsp;|&nbsp; <a href="mailto:asmorap@gmail.com">Contact</a></p>
+</footer>
+
+<dialog class="modal" id="modal" aria-labelledby="modalTitle">
+  <div class="modal-head">
+    <h3 id="modalTitle">Player</h3>
+    <button class="modal-x" id="modalX" type="button" aria-label="Close player">Close</button>
+  </div>
+  <div class="modal-tabs" id="modalTabs"></div>
+  <div class="modal-body" id="modalBody"></div>
+  <div class="modal-links" id="modalLinks"></div>
+</dialog>
+
+<noscript><p style="position:fixed;left:0;right:0;bottom:0;background:#000;color:#fff;padding:12px;text-align:center;z-index:999">Please enable JavaScript to see the 3D experience. Links: <a href="https://open.spotify.com/artist/0Zw4jjy9vBDgwKBVbXfhYW">Spotify</a></p></noscript>
+
+<script type="module" src="main.js"></script>
 </body>
 </html>
