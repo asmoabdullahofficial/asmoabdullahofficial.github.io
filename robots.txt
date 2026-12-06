@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://asmoabdullahofficial.github.io/sitemap.xml
