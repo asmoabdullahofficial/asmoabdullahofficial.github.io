@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T00:12:24.887Z",
+  "updated": "2026-12-08T18:40:36.740Z",
   "apple": [
     {
       "id": "6841182964",
@@ -126,8 +126,7 @@
       "date": "2026-08-25",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/f2/3d/e3/f23de324-3736-d936-e073-b708c2026560/artwork.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/om/album/rockstar-2-single/6805189910",
-      "local": "covers/6805189910.jpg",
-      "yt": "OLAK5uy_mrp9txFaRZre0dHl2nZZXXDyfvkqBHAG0"
+      "local": "covers/6805189910.jpg"
     },
     {
       "id": "6804796815",
@@ -231,8 +230,7 @@
       "date": "2025-12-23",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/5f/ac/a3/5faca3a1-658e-84cb-b706-b8c3f0c5bc83/artwork.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/om/album/nashedi-single/1863915771",
-      "local": "covers/1863915771.jpg",
-      "yt": "OLAK5uy_k8L7OCkIEjsVStxZcX0qcbusd-S8-mzp4"
+      "local": "covers/1863915771.jpg"
     },
     {
       "id": "1860912937",
@@ -261,8 +259,7 @@
       "date": "2025-12-12",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/63/ed/4f63ede0-7ac2-ac09-c2cf-b5a7dc31a074/artwork.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/om/album/sylheti-vibes-single/1860948107",
-      "local": "covers/1860948107.jpg",
-      "yt": "OLAK5uy_nu745v4DErw1jgWX0Qtx7dxHyu1bkV_f8"
+      "local": "covers/1860948107.jpg"
     },
     {
       "id": "1860873513",
@@ -271,8 +268,7 @@
       "date": "2025-12-12",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/38/ec/c9/38ecc914-1af6-c583-ffed-9f26e1a8053e/artwork.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/om/album/i-am-gone-single/1860873513",
-      "local": "covers/1860873513.jpg",
-      "yt": "OLAK5uy_kOQ2JHseeDAHST-tXW4Wd4VsaTom38d_0"
+      "local": "covers/1860873513.jpg"
     },
     {
       "id": "1860523535",
@@ -451,14 +447,6 @@
       "cover": "https://yt3.googleusercontent.com/T1oX4x-Jir2uCadv8-u0hsNL5PWsAyyHKS8cgbNPspjB8KdkV0s2lzmosGCOB48Ix7XnnIuiVEgpCgsL1Q=w600-h600-l90-rj"
     },
     {
-      "browseId": "MPREb_wVaEeA54v24",
-      "playlist": "OLAK5uy_mrp9txFaRZre0dHl2nZZXXDyfvkqBHAG0",
-      "name": "ROCKSTAR 2",
-      "type": "Single",
-      "year": "2026",
-      "cover": "https://yt3.googleusercontent.com/t6lLejKI11G9CXxrPQvIi8vlfP2lAyUh4-gCeP7ynhUx5UcZHQ_9nrLuopFgx-qgNe-uFy_xACKSsG8=w600-h600-l90-rj"
-    },
-    {
       "browseId": "MPREb_jNkrAdGFiy2",
       "playlist": "OLAK5uy_lOQAWp4BBt6CgrPmW3BgkS9kRLNqv6-Gw",
       "name": "UNNOTI (উন্নতি) — ASMO ABDULLAH",
@@ -547,36 +535,12 @@
       "cover": "https://yt3.googleusercontent.com/nhv7oIP6GeVP7IVoHydoMe4KlfGHEq2vcns2YJrcTuvQRuuIvqWaCizgzqurHF5U5t7kc9ALjww3jppn=w600-h600-l90-rj"
     },
     {
-      "browseId": "MPREb_tzqLZM1QlNR",
-      "playlist": "OLAK5uy_k8L7OCkIEjsVStxZcX0qcbusd-S8-mzp4",
-      "name": "NASHEDI",
-      "type": "Single",
-      "year": "2025",
-      "cover": "https://yt3.googleusercontent.com/2TIBQWbYm9sB-s7IuxJwK5zpORB-qlLPlGiJevFpvhwu0dCV-D5DOkqRLuQiEsmCNGsx9JxIaEmW3yPV=w600-h600-l90-rj"
-    },
-    {
       "browseId": "MPREb_U9EibyG2EsE",
       "playlist": "OLAK5uy_kMpqjjYIwh2ozAyYUUaye2lNrIwGN8J88",
       "name": "KHWAB স্বপ্ন",
       "type": "Single",
       "year": "2025",
       "cover": "https://yt3.googleusercontent.com/Ip13Q2cKnpJuBfYogt_1wFUFFy6NYb_C4E2-et-ubiBpWkcuTX_ZmjkYuftMlshclPV6IeDvsmNrsQmbfw=w600-h600-l90-rj"
-    },
-    {
-      "browseId": "MPREb_vko6VzliMGL",
-      "playlist": "OLAK5uy_nu745v4DErw1jgWX0Qtx7dxHyu1bkV_f8",
-      "name": "SYLHETI VIBES",
-      "type": "Single",
-      "year": "2025",
-      "cover": "https://yt3.googleusercontent.com/Eu6rtq2p3NEqUmR8_UFxlrutisLO3CvGu-JvOVdI-D38WLlWwrKCGIIbT-8CppKqWMQ55InfFKhY-DgV=w600-h600-l90-rj"
-    },
-    {
-      "browseId": "MPREb_yEElRkhL0Ay",
-      "playlist": "OLAK5uy_kOQ2JHseeDAHST-tXW4Wd4VsaTom38d_0",
-      "name": "I AM GONE",
-      "type": "Single",
-      "year": "2025",
-      "cover": "https://yt3.googleusercontent.com/zyskIO70ROGNsStPsptaZLC7QzpJT6Xg8PmZ0k9yTV8Y9PCXGA2RJS0Kiw47Pm0Iij-AqVM8qUKUrAI=w600-h600-l90-rj"
     },
     {
       "browseId": "MPREb_4n9XaLTdb93",
