@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:50:55.120Z",
+  "updated": "2026-12-15T14:02:41.623Z",
   "apple": [
     {
       "id": "6846795171",
@@ -8,7 +8,8 @@
       "date": "2026-12-13",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f8/60/f7/f860f79a-280d-30ff-9afc-9e9e9e280994/artwork.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/om/album/kaatil-%E0%A6%95-%E0%A6%A4-%E0%A6%B2-single/6846795171",
-      "local": "covers/6846795171.jpg"
+      "local": "covers/6846795171.jpg",
+      "yt": "OLAK5uy_lwE4Q99VkCVQc9LOLTJqMOJ1lMx8YgZeU"
     },
     {
       "id": "6845108332",
@@ -342,6 +343,14 @@
       "type": "Release",
       "year": "2025",
       "cover": "https://yt3.googleusercontent.com/comX3w1k9glcAeG8HIZZEfxi6j1cO8GbDLlqdWuHbVyrWqS-_XRLnvknk0NKAyJzC_EK_ayWFqq6oSig=w600-h600-l90-rj"
+    },
+    {
+      "browseId": "MPREb_WNo9oCaUR1D",
+      "playlist": "OLAK5uy_lwE4Q99VkCVQc9LOLTJqMOJ1lMx8YgZeU",
+      "name": "KAATIL - কাতিল",
+      "type": "Single",
+      "year": "2026",
+      "cover": "https://yt3.googleusercontent.com/HiM4YWBijprHvIGvxUA0vyKQq3hSOTEid_r-EJMMthvirCOjNPNNoiLSHyhfCXAntcdZOdzlRyOJHgfB=w600-h600-l90-rj"
     },
     {
       "browseId": "MPREb_RDx5fHYmsXv",
