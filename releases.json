@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T21:57:55.605Z",
+  "updated": "2026-12-27T22:24:22.217Z",
   "apple": [
     {
       "id": "6852479525",
@@ -8,7 +8,8 @@
       "date": "2026-12-26",
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/49/40/e3/4940e318-2df1-9707-b8a5-6b93333cfd4e/artwork.jpg/600x600bb.jpg",
       "url": "https://music.apple.com/om/album/shopner-thikana-%E0%A6%B8-%E0%A6%AC%E0%A6%AA-%E0%A6%A8-%E0%A6%B0-%E0%A6%A0-%E0%A6%95-%E0%A6%A8-single/6852479525",
-      "local": "covers/6852479525.jpg"
+      "local": "covers/6852479525.jpg",
+      "yt": "OLAK5uy_kNkFjc_HLc-JyiScAfkua1v5KAed22G8A"
     },
     {
       "id": "6850520318",
@@ -362,6 +363,14 @@
       "type": "Release",
       "year": "2025",
       "cover": "https://yt3.googleusercontent.com/comX3w1k9glcAeG8HIZZEfxi6j1cO8GbDLlqdWuHbVyrWqS-_XRLnvknk0NKAyJzC_EK_ayWFqq6oSig=w600-h600-l90-rj"
+    },
+    {
+      "browseId": "MPREb_dCvwRLZcmVr",
+      "playlist": "OLAK5uy_kNkFjc_HLc-JyiScAfkua1v5KAed22G8A",
+      "name": "SHOPNER THIKANA - স্বপ্নের ঠিকানা",
+      "type": "Single",
+      "year": "2026",
+      "cover": "https://yt3.googleusercontent.com/HMtzIPAZWEweCdLz_Uwhb88yR4IyfefwcivQEleSn2f2ILAbHwLwuVu9wdZd2R85lK7ImV-1f0C_d-gc=w600-h600-l90-rj"
     },
     {
       "browseId": "MPREb_FCIGawvrJiK",
